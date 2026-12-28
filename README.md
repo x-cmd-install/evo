@@ -38,7 +38,7 @@ Total: **66,658** lines of code across **190** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,541 · **Forks**: 121 · **Open issues**: 38 · **Contributors**: 6
+- **Stars**: 1,543 · **Forks**: 121 · **Open issues**: 38 · **Contributors**: 6
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **66,658** lines of code across **190** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-28 | 0 | 1 | 0 | 0 | 1 | 1 |
-| 90d | 2026-09-28 | 0 | 3 | 0 | 0 | 1 | 3 |
-| last180d | 2026-06-30 | 7 | 5 | 18 | 0 | 9 | 4 |
-| 360d | 2026-01-01 | 59 | 43 | 20 | 21 | 17 | 432 |
-| last720d | 2025-01-06 | 59 | 43 | 20 | 21 | 17 | 461 |
+| 30d | 2026-11-28 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-29 | 0 | 1 | 0 | 0 | 1 | 1 |
+| 90d | 2026-09-29 | 0 | 3 | 0 | 0 | 1 | 3 |
+| last180d | 2026-07-01 | 6 | 4 | 18 | 0 | 9 | 4 |
+| 360d | 2026-01-02 | 59 | 43 | 20 | 21 | 17 | 432 |
+| last720d | 2025-01-07 | 59 | 43 | 20 | 21 | 17 | 461 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for evo lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:09:56Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:05:34Z._
